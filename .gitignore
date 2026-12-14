@@ -1,0 +1,36 @@
+# Data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/features/*
+!data/features/.gitkeep
+
+# DVC
+!*.dvc
+!data/**/.dvc
+!data/**/.gitignore
+.dvc/tmp/
+
+# Models
+models/*.pkl
+models/*.onnx
+
+# Environnements
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
