@@ -100,6 +100,33 @@ La metrique utilisee est la RMSE (Root Mean Squared Error).
 Les resultats sont sauvegardes dans models/metrics.json
 et enregistres dans MLflow.
 
+
+## Resultats experimentaux
+
+Le modele baseline a ete entraine avec succes sur MovieLens 1M.
+
+- Algorithme : Baseline Mean
+- Seed : 42
+- Donnees d'entrainement : 80 %
+- Donnees de test : 20 %
+- RMSE normalisee : 0.19646584856522495
+- Statut : Finished
+
+### Interface MLflow
+
+#### Parametres et resultats
+
+![MLflow Overview](screenshots/mlflow-overview.webp)
+
+#### Visualisation de la RMSE
+
+![MLflow Metrics](screenshots/mlflow-metrics.webp)
+
+#### Artefacts generes
+
+![MLflow Artifacts](screenshots/mlflow-artifacts.webp)
+
+
 ## Conclusion
 
 Ce TP permet de mettre en place les bases d'un projet
